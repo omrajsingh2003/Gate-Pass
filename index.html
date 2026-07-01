@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Gate Pass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="WhatsApp Image 2026-06-28 at 22.21.35.jpeg" alt="School Logo">
+        <h1>INTEGRAL UNIVERSITY</h1>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="records.html">Pass Records</a>
+    </nav>
+</header>
+
+<div class="container">
+
+<h2>Student Gate Pass Form</h2>
+
+<form id="gatePassForm">
+
+<div class="form-grid">
+
+<div class="left">
+
+<label>Student Name</label>
+<input type="text" id="name" required>
+
+<label>Roll Number</label>
+<input type="text" id="roll" required>
+
+<label>Class</label>
+<input type="text" id="class" required>
+
+<label>Section</label>
+<input type="text" id="section">
+
+<label>Father Name</label>
+<input type="text" id="father">
+
+<label>Address</label>
+<textarea id="address"></textarea>
+
+<label>Mobile Number</label>
+<input type="tel" id="mobile">
+
+</div>
+
+<div class="right">
+
+<label>Date</label>
+<input type="date" id="date">
+
+<label>Out Time</label>
+<input type="time" id="outTime">
+
+<label>Return Time</label>
+<input type="time" id="returnTime">
+
+<label>Reason</label>
+<textarea id="reason"></textarea>
+
+<label>Teacher Approval</label>
+<select id="teacher">
+<option>Approved</option>
+<option>Pending</option>
+</select>
+
+<label>Upload Photo</label>
+<input type="file" id="photo" accept="image/*">
+
+<img id="preview">
+
+</div>
+
+</div>
+
+<div class="buttons">
+<button type="submit">Save Pass</button>
+<button type="reset">Reset</button>
+</div>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
